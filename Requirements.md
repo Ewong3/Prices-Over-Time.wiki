@@ -1,1 +1,1 @@
-**# Requirements as of June 22, 2018**
+**Requirements as of June 22, 2018**
